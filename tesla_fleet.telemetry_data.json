@@ -1,0 +1,2276 @@
+[{
+  "_id": {
+    "$oid": "6894664309a709465f98ef8b"
+  },
+  "vehicle_id": "7433eaf1-a5c5-4db1-a727-d4d21069982f",
+  "timestamp": "2025-08-05T17:20:55.933439Z",
+  "location": {
+    "latitude": 37.396864,
+    "longitude": -122.15835
+  },
+  "speed_kmh": 108.8,
+  "battery_level_pct": 38.5,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:31.305821",
+  "battery_status": "LOW",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:31.424421",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664309a709465f98ef8c"
+  },
+  "vehicle_id": "b31cbea7-c912-405d-a30d-44be96b4b0be",
+  "timestamp": "2025-08-05T17:20:56.933439Z",
+  "location": {
+    "latitude": 37.331186,
+    "longitude": -122.183918
+  },
+  "speed_kmh": 10.1,
+  "battery_level_pct": 82.6,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:31.502522",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:31.517113",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664309a709465f98ef8d"
+  },
+  "vehicle_id": "bc21191d-de0b-44be-9fff-6313eaf20172",
+  "timestamp": "2025-08-05T17:20:57.933439Z",
+  "location": {
+    "latitude": 37.351082,
+    "longitude": -122.111093
+  },
+  "speed_kmh": 91.6,
+  "battery_level_pct": 49.9,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:31.606272",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:31.624734",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664309a709465f98ef8e"
+  },
+  "vehicle_id": "dcd9014b-c384-4b99-b2f3-1ccea01a473e",
+  "timestamp": "2025-08-05T17:20:58.933439Z",
+  "location": {
+    "latitude": 37.334253,
+    "longitude": -122.188661
+  },
+  "speed_kmh": 59.2,
+  "battery_level_pct": 89.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:31.711913",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:31.730362",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664309a709465f98ef8f"
+  },
+  "vehicle_id": "7fc5e556-d9fd-4db8-b79a-9507ebe434e3",
+  "timestamp": "2025-08-05T17:20:59.933439Z",
+  "location": {
+    "latitude": 37.439947,
+    "longitude": -122.187471
+  },
+  "speed_kmh": 75.7,
+  "battery_level_pct": 54.1,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:31.815189",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:31.831618",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664309a709465f98ef90"
+  },
+  "vehicle_id": "a06eeca4-969b-4f97-bc48-a419bfdfa301",
+  "timestamp": "2025-08-05T17:21:00.933439Z",
+  "location": {
+    "latitude": 37.305396,
+    "longitude": -122.163871
+  },
+  "speed_kmh": 29.9,
+  "battery_level_pct": 91,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:31.920940",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:31.936225",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef91"
+  },
+  "vehicle_id": "b0f508b0-4600-4826-8861-78015a12077b",
+  "timestamp": "2025-08-05T17:21:01.933439Z",
+  "location": {
+    "latitude": 37.312765,
+    "longitude": -122.171392
+  },
+  "speed_kmh": 101.1,
+  "battery_level_pct": 64.2,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:32.024780",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:32.033877",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef92"
+  },
+  "vehicle_id": "0568cf5c-52dc-466f-a60c-144a06ba2e5d",
+  "timestamp": "2025-08-05T17:21:02.933439Z",
+  "location": {
+    "latitude": 37.397899,
+    "longitude": -122.117333
+  },
+  "speed_kmh": 111.3,
+  "battery_level_pct": 51.3,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:32.127395",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:32.141992",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef93"
+  },
+  "vehicle_id": "d4f3a7c7-ae60-4c7f-8b5c-57b6304bd06a",
+  "timestamp": "2025-08-05T17:21:03.933439Z",
+  "location": {
+    "latitude": 37.443653,
+    "longitude": -122.157164
+  },
+  "speed_kmh": 28,
+  "battery_level_pct": 26,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:32.231692",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:32.244235",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef94"
+  },
+  "vehicle_id": "f40a551a-76ed-4ed8-acc9-6f35934a0aa6",
+  "timestamp": "2025-08-05T17:21:04.933439Z",
+  "location": {
+    "latitude": 37.308483,
+    "longitude": -122.174999
+  },
+  "speed_kmh": 14.7,
+  "battery_level_pct": 52.7,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:32.335070",
+  "battery_status": "MEDIUM",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:32.341722",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef95"
+  },
+  "vehicle_id": "4fa5fd3a-02d2-402b-a829-3557c5516c5e",
+  "timestamp": "2025-08-05T17:21:05.933439Z",
+  "location": {
+    "latitude": 37.461506,
+    "longitude": -122.118561
+  },
+  "speed_kmh": 71.9,
+  "battery_level_pct": 78,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:32.438903",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:32.448465",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef96"
+  },
+  "vehicle_id": "594eae3c-9d20-4934-8dd6-04e3dfe144aa",
+  "timestamp": "2025-08-05T17:21:06.933439Z",
+  "location": {
+    "latitude": 37.386751,
+    "longitude": -122.116432
+  },
+  "speed_kmh": 27.3,
+  "battery_level_pct": 91.3,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:32.541914",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:32.557354",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef97"
+  },
+  "vehicle_id": "5d5a80a0-5423-492b-b6df-f1a5f3dce96e",
+  "timestamp": "2025-08-05T17:21:07.933439Z",
+  "location": {
+    "latitude": 37.307383,
+    "longitude": -122.156388
+  },
+  "speed_kmh": 120,
+  "battery_level_pct": 59.1,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:32.646083",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:32.663983",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef98"
+  },
+  "vehicle_id": "0c8a2554-a27d-457d-bf2c-2b7ba1d5b4f6",
+  "timestamp": "2025-08-05T17:21:08.933439Z",
+  "location": {
+    "latitude": 37.341448,
+    "longitude": -122.19612
+  },
+  "speed_kmh": 28.6,
+  "battery_level_pct": 52.4,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:32.752571",
+  "battery_status": "MEDIUM",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:32.770933",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef99"
+  },
+  "vehicle_id": "cd98bc69-f899-476c-8e3e-0e5aac211ba1",
+  "timestamp": "2025-08-05T17:21:09.933439Z",
+  "location": {
+    "latitude": 37.324362,
+    "longitude": -122.106466
+  },
+  "speed_kmh": 103.7,
+  "battery_level_pct": 69.2,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:32.857692",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:32.873202",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664409a709465f98ef9a"
+  },
+  "vehicle_id": "8d9d02b9-4d3f-4366-a61f-3654828b9c31",
+  "timestamp": "2025-08-05T17:21:10.933439Z",
+  "location": {
+    "latitude": 37.498401,
+    "longitude": -122.123103
+  },
+  "speed_kmh": 19.1,
+  "battery_level_pct": 95.3,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:32.963061",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:32.971432",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98ef9b"
+  },
+  "vehicle_id": "df2d1735-33b9-42bb-a368-e2720ddde9e7",
+  "timestamp": "2025-08-05T17:21:11.933439Z",
+  "location": {
+    "latitude": 37.315917,
+    "longitude": -122.111189
+  },
+  "speed_kmh": 21.7,
+  "battery_level_pct": 28.5,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:33.065256",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:33.074836",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98ef9c"
+  },
+  "vehicle_id": "59fc0bc0-9f30-46fb-8062-609da52a1abc",
+  "timestamp": "2025-08-05T17:21:12.933439Z",
+  "location": {
+    "latitude": 37.492285,
+    "longitude": -122.188772
+  },
+  "speed_kmh": 79.4,
+  "battery_level_pct": 35.4,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:33.168340",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:33.178921",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98ef9d"
+  },
+  "vehicle_id": "95302aa9-fa60-47f8-923f-c2dc50bce57d",
+  "timestamp": "2025-08-05T17:21:13.933439Z",
+  "location": {
+    "latitude": 37.437984,
+    "longitude": -122.103092
+  },
+  "speed_kmh": 114.6,
+  "battery_level_pct": 37.2,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:33.271704",
+  "battery_status": "LOW",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:33.282800",
+  "risk_score": 6
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98ef9e"
+  },
+  "vehicle_id": "c7fed387-c075-4c8a-8d15-6e54dade3fb3",
+  "timestamp": "2025-08-05T17:21:14.933439Z",
+  "location": {
+    "latitude": 37.354823,
+    "longitude": -122.101736
+  },
+  "speed_kmh": 72.9,
+  "battery_level_pct": 24.8,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:33.375604",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:33.380687",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98ef9f"
+  },
+  "vehicle_id": "2d5c11dc-c1ac-4afe-81e2-49cd3a6239aa",
+  "timestamp": "2025-08-05T17:21:15.933439Z",
+  "location": {
+    "latitude": 37.468058,
+    "longitude": -122.102208
+  },
+  "speed_kmh": 65,
+  "battery_level_pct": 52.2,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:33.478885",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:33.486768",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98efa0"
+  },
+  "vehicle_id": "87027abe-714c-4bfa-8f6e-764876a7932d",
+  "timestamp": "2025-08-05T17:21:16.933439Z",
+  "location": {
+    "latitude": 37.318529,
+    "longitude": -122.133635
+  },
+  "speed_kmh": 39.3,
+  "battery_level_pct": 59.8,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:33.581158",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:33.591306",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98efa1"
+  },
+  "vehicle_id": "e3df5533-f2dc-48f1-b920-2287c81ae55c",
+  "timestamp": "2025-08-05T17:21:17.933439Z",
+  "location": {
+    "latitude": 37.311476,
+    "longitude": -122.105026
+  },
+  "speed_kmh": 6.5,
+  "battery_level_pct": 89.3,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:33.683009",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:33.693848",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98efa2"
+  },
+  "vehicle_id": "0ddd173e-c73f-4523-88dc-11513809b78c",
+  "timestamp": "2025-08-05T17:21:18.933439Z",
+  "location": {
+    "latitude": 37.415954,
+    "longitude": -122.130196
+  },
+  "speed_kmh": 15.6,
+  "battery_level_pct": 86.1,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:33.786370",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:33.794819",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98efa3"
+  },
+  "vehicle_id": "b5b3f83d-76ca-4ea2-8e85-79c2518ce3b9",
+  "timestamp": "2025-08-05T17:21:19.933439Z",
+  "location": {
+    "latitude": 37.336881,
+    "longitude": -122.113433
+  },
+  "speed_kmh": 30.9,
+  "battery_level_pct": 62.1,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:33.889706",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:33.896773",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664509a709465f98efa4"
+  },
+  "vehicle_id": "d48d09fe-6183-4767-8e3d-3becfe821c1a",
+  "timestamp": "2025-08-05T17:21:20.933439Z",
+  "location": {
+    "latitude": 37.416827,
+    "longitude": -122.109524
+  },
+  "speed_kmh": 20.9,
+  "battery_level_pct": 73.2,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:33.991799",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:33.999332",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efa5"
+  },
+  "vehicle_id": "24dae994-4283-4aad-9c6a-cd3210376bf2",
+  "timestamp": "2025-08-05T17:21:21.933439Z",
+  "location": {
+    "latitude": 37.385674,
+    "longitude": -122.113938
+  },
+  "speed_kmh": 31.2,
+  "battery_level_pct": 88.9,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:34.093674",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:34.100840",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efa6"
+  },
+  "vehicle_id": "67e5bce5-4994-4bb1-a6eb-c83de0c1167b",
+  "timestamp": "2025-08-05T17:21:22.933439Z",
+  "location": {
+    "latitude": 37.317304,
+    "longitude": -122.187943
+  },
+  "speed_kmh": 39,
+  "battery_level_pct": 83.1,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:34.196253",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:34.210839",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efa7"
+  },
+  "vehicle_id": "f819584e-6b69-4e8a-8647-f344e71c51e7",
+  "timestamp": "2025-08-05T17:21:23.933439Z",
+  "location": {
+    "latitude": 37.40896,
+    "longitude": -122.19681
+  },
+  "speed_kmh": 72.2,
+  "battery_level_pct": 75.8,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:34.300363",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:34.312031",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efa8"
+  },
+  "vehicle_id": "8aaef342-2fea-4c8f-93c9-f916dac477ae",
+  "timestamp": "2025-08-05T17:21:24.933439Z",
+  "location": {
+    "latitude": 37.323499,
+    "longitude": -122.146628
+  },
+  "speed_kmh": 57.4,
+  "battery_level_pct": 27.3,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:34.403762",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:34.408073",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efa9"
+  },
+  "vehicle_id": "58493663-19a2-421b-895c-4159f5d81d80",
+  "timestamp": "2025-08-05T17:21:25.933439Z",
+  "location": {
+    "latitude": 37.480376,
+    "longitude": -122.15542
+  },
+  "speed_kmh": 56.2,
+  "battery_level_pct": 94.4,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:34.505893",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:34.514560",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efaa"
+  },
+  "vehicle_id": "6bd57be1-cc6e-4724-bb3d-a1b4e9e57549",
+  "timestamp": "2025-08-05T17:21:26.933439Z",
+  "location": {
+    "latitude": 37.466434,
+    "longitude": -122.103395
+  },
+  "speed_kmh": 26.3,
+  "battery_level_pct": 77.9,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:34.609149",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:34.617772",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efab"
+  },
+  "vehicle_id": "b6de6ca6-5fc4-44bf-9011-aeb52b5ead8b",
+  "timestamp": "2025-08-05T17:21:27.933439Z",
+  "location": {
+    "latitude": 37.348753,
+    "longitude": -122.152325
+  },
+  "speed_kmh": 83,
+  "battery_level_pct": 40.3,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:34.711755",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:34.720830",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efac"
+  },
+  "vehicle_id": "bcb5ae32-316f-4457-bff2-5d2f737bdc5d",
+  "timestamp": "2025-08-05T17:21:28.933439Z",
+  "location": {
+    "latitude": 37.433288,
+    "longitude": -122.179418
+  },
+  "speed_kmh": 42.5,
+  "battery_level_pct": 76,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:34.814237",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:34.825305",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664609a709465f98efad"
+  },
+  "vehicle_id": "c09732bf-ece6-4653-8f20-6b15454d287d",
+  "timestamp": "2025-08-05T17:21:29.933439Z",
+  "location": {
+    "latitude": 37.423326,
+    "longitude": -122.174072
+  },
+  "speed_kmh": 115.2,
+  "battery_level_pct": 33.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:34.918379",
+  "battery_status": "LOW",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:34.927251",
+  "risk_score": 6
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efae"
+  },
+  "vehicle_id": "44bbac72-0227-4dfa-90b4-21c49ae97776",
+  "timestamp": "2025-08-05T17:21:30.933439Z",
+  "location": {
+    "latitude": 37.488727,
+    "longitude": -122.130125
+  },
+  "speed_kmh": 61.3,
+  "battery_level_pct": 92.4,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:35.022108",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:35.033985",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efaf"
+  },
+  "vehicle_id": "0c59d99f-fb03-4aee-8da0-f8c740015baa",
+  "timestamp": "2025-08-05T17:21:31.933439Z",
+  "location": {
+    "latitude": 37.416256,
+    "longitude": -122.181891
+  },
+  "speed_kmh": 46,
+  "battery_level_pct": 82.7,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:35.125184",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:35.138555",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb0"
+  },
+  "vehicle_id": "040344a9-4d62-4593-82ce-d662b404e548",
+  "timestamp": "2025-08-05T17:21:32.933439Z",
+  "location": {
+    "latitude": 37.388362,
+    "longitude": -122.187972
+  },
+  "speed_kmh": 44.2,
+  "battery_level_pct": 60,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:35.229781",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:35.241391",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb1"
+  },
+  "vehicle_id": "2e052165-a59c-4e2b-b993-cf84a2876439",
+  "timestamp": "2025-08-05T17:21:33.933439Z",
+  "location": {
+    "latitude": 37.37452,
+    "longitude": -122.16493
+  },
+  "speed_kmh": 87.2,
+  "battery_level_pct": 31.8,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:35.333483",
+  "battery_status": "LOW",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:35.347911",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb2"
+  },
+  "vehicle_id": "7c004887-34cb-4622-a08c-6130364e073a",
+  "timestamp": "2025-08-05T17:21:34.933439Z",
+  "location": {
+    "latitude": 37.33029,
+    "longitude": -122.148676
+  },
+  "speed_kmh": 11.9,
+  "battery_level_pct": 39,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:35.438722",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:35.452316",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb3"
+  },
+  "vehicle_id": "bf4f73d6-7b7b-4d81-a783-bc7908a281b8",
+  "timestamp": "2025-08-05T17:21:35.933439Z",
+  "location": {
+    "latitude": 37.41857,
+    "longitude": -122.134076
+  },
+  "speed_kmh": 60.6,
+  "battery_level_pct": 66.9,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:35.542677",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:35.556208",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb4"
+  },
+  "vehicle_id": "34bf06a0-425a-4d74-9c1d-13f323a0149c",
+  "timestamp": "2025-08-05T17:21:36.933439Z",
+  "location": {
+    "latitude": 37.374709,
+    "longitude": -122.119989
+  },
+  "speed_kmh": 105.3,
+  "battery_level_pct": 65.1,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:35.646383",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:35.661931",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb5"
+  },
+  "vehicle_id": "3628152c-f350-46b8-a4b8-8748d8d6e8fb",
+  "timestamp": "2025-08-05T17:21:37.933439Z",
+  "location": {
+    "latitude": 37.310193,
+    "longitude": -122.101058
+  },
+  "speed_kmh": 48,
+  "battery_level_pct": 85.7,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:35.750709",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:35.762669",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb6"
+  },
+  "vehicle_id": "47293e81-97b8-4916-a4c7-8f6d91e29b74",
+  "timestamp": "2025-08-05T17:21:38.933439Z",
+  "location": {
+    "latitude": 37.405681,
+    "longitude": -122.183525
+  },
+  "speed_kmh": 102,
+  "battery_level_pct": 73.1,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:35.854195",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:35.866411",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664709a709465f98efb7"
+  },
+  "vehicle_id": "2c784a12-fb67-4cf4-b657-d5960522d2a7",
+  "timestamp": "2025-08-05T17:21:39.933439Z",
+  "location": {
+    "latitude": 37.422417,
+    "longitude": -122.155269
+  },
+  "speed_kmh": 14.6,
+  "battery_level_pct": 27.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:35.957137",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:35.970034",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efb8"
+  },
+  "vehicle_id": "297735de-8235-4268-bf5d-ea277d2cf5cc",
+  "timestamp": "2025-08-05T17:21:40.933439Z",
+  "location": {
+    "latitude": 37.349904,
+    "longitude": -122.163343
+  },
+  "speed_kmh": 61.1,
+  "battery_level_pct": 85.5,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:36.061788",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:36.073681",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efb9"
+  },
+  "vehicle_id": "33d7b865-233e-486b-acf2-5ab0d04144e8",
+  "timestamp": "2025-08-05T17:21:41.933439Z",
+  "location": {
+    "latitude": 37.395035,
+    "longitude": -122.197902
+  },
+  "speed_kmh": 77.3,
+  "battery_level_pct": 59,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:36.166310",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:36.174891",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efba"
+  },
+  "vehicle_id": "8ff8407d-2bc3-46b6-b2ed-44678b3bf2db",
+  "timestamp": "2025-08-05T17:21:42.933439Z",
+  "location": {
+    "latitude": 37.453908,
+    "longitude": -122.182367
+  },
+  "speed_kmh": 81.9,
+  "battery_level_pct": 95.6,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:36.269510",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:36.277984",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efbb"
+  },
+  "vehicle_id": "1bfe430a-f6c2-4fac-bdc6-5917ffd807a8",
+  "timestamp": "2025-08-05T17:21:43.933439Z",
+  "location": {
+    "latitude": 37.472817,
+    "longitude": -122.116865
+  },
+  "speed_kmh": 11,
+  "battery_level_pct": 47.1,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:36.372706",
+  "battery_status": "MEDIUM",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:36.382121",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efbc"
+  },
+  "vehicle_id": "8374a92a-1973-4ee2-a91e-666207459278",
+  "timestamp": "2025-08-05T17:21:44.933439Z",
+  "location": {
+    "latitude": 37.32098,
+    "longitude": -122.163245
+  },
+  "speed_kmh": 7.8,
+  "battery_level_pct": 31.4,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:36.476378",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:36.491753",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efbd"
+  },
+  "vehicle_id": "6571bc7e-53ca-4d6b-a3cd-135b613840ce",
+  "timestamp": "2025-08-05T17:21:45.933439Z",
+  "location": {
+    "latitude": 37.377357,
+    "longitude": -122.158422
+  },
+  "speed_kmh": 59.4,
+  "battery_level_pct": 93.8,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:36.583215",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:36.600537",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efbe"
+  },
+  "vehicle_id": "4388a6cb-5d24-4692-9e98-87e13df23c39",
+  "timestamp": "2025-08-05T17:21:46.933439Z",
+  "location": {
+    "latitude": 37.345842,
+    "longitude": -122.112324
+  },
+  "speed_kmh": 21,
+  "battery_level_pct": 40.1,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:36.688947",
+  "battery_status": "MEDIUM",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:36.708766",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efbf"
+  },
+  "vehicle_id": "71b6f3fb-633f-4394-88bc-672be8bf9069",
+  "timestamp": "2025-08-05T17:21:47.933439Z",
+  "location": {
+    "latitude": 37.353958,
+    "longitude": -122.105083
+  },
+  "speed_kmh": 62.5,
+  "battery_level_pct": 65.9,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:36.798620",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:36.811727",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664809a709465f98efc0"
+  },
+  "vehicle_id": "22f5b367-6abb-410c-b392-2663e3b15e71",
+  "timestamp": "2025-08-05T17:21:48.933439Z",
+  "location": {
+    "latitude": 37.453155,
+    "longitude": -122.127566
+  },
+  "speed_kmh": 65.3,
+  "battery_level_pct": 27.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:36.902393",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:36.919111",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc1"
+  },
+  "vehicle_id": "51abb634-ce62-4161-8657-5a63bb50afbb",
+  "timestamp": "2025-08-05T17:21:49.933439Z",
+  "location": {
+    "latitude": 37.489307,
+    "longitude": -122.19022
+  },
+  "speed_kmh": 59.9,
+  "battery_level_pct": 84.5,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:37.008279",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:37.021890",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc2"
+  },
+  "vehicle_id": "abf03d19-d05c-42a5-8a43-da65c6e6497d",
+  "timestamp": "2025-08-05T17:21:50.933439Z",
+  "location": {
+    "latitude": 37.41832,
+    "longitude": -122.174358
+  },
+  "speed_kmh": 47.9,
+  "battery_level_pct": 62.9,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:37.112029",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:37.127360",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc3"
+  },
+  "vehicle_id": "b694e860-b743-4fc9-9059-96cd77f359d8",
+  "timestamp": "2025-08-05T17:21:51.933439Z",
+  "location": {
+    "latitude": 37.435363,
+    "longitude": -122.127399
+  },
+  "speed_kmh": 11.8,
+  "battery_level_pct": 26.3,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:37.216260",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:37.235349",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc4"
+  },
+  "vehicle_id": "0b6f8628-6c38-4651-b2fa-0cb97256a396",
+  "timestamp": "2025-08-05T17:21:52.933439Z",
+  "location": {
+    "latitude": 37.416631,
+    "longitude": -122.144171
+  },
+  "speed_kmh": 39.8,
+  "battery_level_pct": 75.9,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:37.322339",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:37.338846",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc5"
+  },
+  "vehicle_id": "5ce4759c-7787-4ca3-a6f1-596cbaec8a1c",
+  "timestamp": "2025-08-05T17:21:53.933439Z",
+  "location": {
+    "latitude": 37.318902,
+    "longitude": -122.121272
+  },
+  "speed_kmh": 80.4,
+  "battery_level_pct": 82.6,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:37.428300",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:37.447284",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc6"
+  },
+  "vehicle_id": "73eabb14-4ce1-4aef-b973-03a35307e9d0",
+  "timestamp": "2025-08-05T17:21:54.933439Z",
+  "location": {
+    "latitude": 37.472734,
+    "longitude": -122.119201
+  },
+  "speed_kmh": 89.7,
+  "battery_level_pct": 41.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:37.535525",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:37.548843",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc7"
+  },
+  "vehicle_id": "550836e6-1a84-46a6-8165-5062a488f3e3",
+  "timestamp": "2025-08-05T17:21:55.933439Z",
+  "location": {
+    "latitude": 37.493004,
+    "longitude": -122.169171
+  },
+  "speed_kmh": 78.2,
+  "battery_level_pct": 54.8,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:37.639534",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:37.657351",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc8"
+  },
+  "vehicle_id": "c52edb50-cf95-4673-ab51-b69fec3a1c95",
+  "timestamp": "2025-08-05T17:21:56.933439Z",
+  "location": {
+    "latitude": 37.408247,
+    "longitude": -122.141867
+  },
+  "speed_kmh": 113.9,
+  "battery_level_pct": 84,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:37.746288",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:37.763386",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efc9"
+  },
+  "vehicle_id": "7b4e1eb2-a1ea-4a2d-961c-03fd8089845f",
+  "timestamp": "2025-08-05T17:21:57.933439Z",
+  "location": {
+    "latitude": 37.344235,
+    "longitude": -122.120402
+  },
+  "speed_kmh": 108.3,
+  "battery_level_pct": 84.5,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:37.851634",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:37.867515",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664909a709465f98efca"
+  },
+  "vehicle_id": "ae2e8bf4-d772-4d30-9c1a-d6ae87f3250c",
+  "timestamp": "2025-08-05T17:21:58.933439Z",
+  "location": {
+    "latitude": 37.377134,
+    "longitude": -122.116443
+  },
+  "speed_kmh": 32,
+  "battery_level_pct": 36.9,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:37.957685",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:37.974088",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efcb"
+  },
+  "vehicle_id": "802b8713-7829-4f94-9152-81081abf0436",
+  "timestamp": "2025-08-05T17:21:59.933439Z",
+  "location": {
+    "latitude": 37.442616,
+    "longitude": -122.143717
+  },
+  "speed_kmh": 57.3,
+  "battery_level_pct": 74,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:38.062388",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:38.076485",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efcc"
+  },
+  "vehicle_id": "a3009436-80da-4577-9865-731ce4c52383",
+  "timestamp": "2025-08-05T17:22:00.933439Z",
+  "location": {
+    "latitude": 37.406008,
+    "longitude": -122.146115
+  },
+  "speed_kmh": 66.6,
+  "battery_level_pct": 79.3,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:38.167229",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:38.183351",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efcd"
+  },
+  "vehicle_id": "761c8a51-d7b9-45e2-87ca-950a5097a8ba",
+  "timestamp": "2025-08-05T17:22:01.933439Z",
+  "location": {
+    "latitude": 37.488254,
+    "longitude": -122.171346
+  },
+  "speed_kmh": 32.1,
+  "battery_level_pct": 62.4,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:38.273560",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:38.290985",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efce"
+  },
+  "vehicle_id": "d7051039-0407-48a2-b40a-3bc511a96380",
+  "timestamp": "2025-08-05T17:22:02.933439Z",
+  "location": {
+    "latitude": 37.349869,
+    "longitude": -122.148134
+  },
+  "speed_kmh": 6.6,
+  "battery_level_pct": 81.3,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:38.378621",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:38.391841",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efcf"
+  },
+  "vehicle_id": "5c7b659f-caa2-4ec2-a723-439e32c9251b",
+  "timestamp": "2025-08-05T17:22:03.933439Z",
+  "location": {
+    "latitude": 37.372456,
+    "longitude": -122.173576
+  },
+  "speed_kmh": 66.8,
+  "battery_level_pct": 65.2,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:38.482725",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:38.499678",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efd0"
+  },
+  "vehicle_id": "a855adc9-a4e0-4703-8394-4efd15e0edd4",
+  "timestamp": "2025-08-05T17:22:04.933439Z",
+  "location": {
+    "latitude": 37.339072,
+    "longitude": -122.111676
+  },
+  "speed_kmh": 18.2,
+  "battery_level_pct": 27.2,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:38.590469",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:38.605059",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efd1"
+  },
+  "vehicle_id": "935808d6-fc22-43e8-a980-efc6cefd8893",
+  "timestamp": "2025-08-05T17:22:05.933439Z",
+  "location": {
+    "latitude": 37.474875,
+    "longitude": -122.184124
+  },
+  "speed_kmh": 14.3,
+  "battery_level_pct": 86.8,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:38.694426",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:38.711023",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efd2"
+  },
+  "vehicle_id": "c6fd2e8a-9a2b-429c-a702-51c52abe0866",
+  "timestamp": "2025-08-05T17:22:06.933439Z",
+  "location": {
+    "latitude": 37.372937,
+    "longitude": -122.11503
+  },
+  "speed_kmh": 37.3,
+  "battery_level_pct": 53.4,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:38.801288",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:38.817358",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664a09a709465f98efd3"
+  },
+  "vehicle_id": "90ba5abf-1240-46af-931e-7ecb24afbc1e",
+  "timestamp": "2025-08-05T17:22:07.933439Z",
+  "location": {
+    "latitude": 37.385342,
+    "longitude": -122.167697
+  },
+  "speed_kmh": 57.9,
+  "battery_level_pct": 24.3,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:38.906706",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:38.925628",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efd4"
+  },
+  "vehicle_id": "c72b4233-9809-4a74-80e8-81c6497c422e",
+  "timestamp": "2025-08-05T17:22:08.933439Z",
+  "location": {
+    "latitude": 37.442342,
+    "longitude": -122.104635
+  },
+  "speed_kmh": 111.6,
+  "battery_level_pct": 59.6,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:39.014282",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:39.028879",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efd5"
+  },
+  "vehicle_id": "9c703d18-d2bf-47ab-bb8c-013c6cd69613",
+  "timestamp": "2025-08-05T17:22:09.933439Z",
+  "location": {
+    "latitude": 37.494515,
+    "longitude": -122.197711
+  },
+  "speed_kmh": 101.1,
+  "battery_level_pct": 95.8,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:39.118612",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:39.135977",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efd6"
+  },
+  "vehicle_id": "cb019127-e6a8-4d40-9410-e1acaf53c378",
+  "timestamp": "2025-08-05T17:22:10.933439Z",
+  "location": {
+    "latitude": 37.456611,
+    "longitude": -122.134175
+  },
+  "speed_kmh": 93.1,
+  "battery_level_pct": 51.1,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:39.224278",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:39.234860",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efd7"
+  },
+  "vehicle_id": "d3eee797-f452-4e94-9be5-714099223c69",
+  "timestamp": "2025-08-05T17:22:11.933439Z",
+  "location": {
+    "latitude": 37.314127,
+    "longitude": -122.107934
+  },
+  "speed_kmh": 39.4,
+  "battery_level_pct": 22.8,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:39.327030",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:39.331217",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efd8"
+  },
+  "vehicle_id": "6a46a98b-b4cb-4b9f-a441-cec018e0a928",
+  "timestamp": "2025-08-05T17:22:12.933439Z",
+  "location": {
+    "latitude": 37.418693,
+    "longitude": -122.166755
+  },
+  "speed_kmh": 56.6,
+  "battery_level_pct": 32.4,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:39.428456",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:39.433047",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efd9"
+  },
+  "vehicle_id": "ac50f265-be89-4541-a6e5-034dd6a699f0",
+  "timestamp": "2025-08-05T17:22:13.933439Z",
+  "location": {
+    "latitude": 37.444189,
+    "longitude": -122.102395
+  },
+  "speed_kmh": 115.7,
+  "battery_level_pct": 82.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:39.530074",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:39.549586",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efda"
+  },
+  "vehicle_id": "1f1979f3-870e-4084-8ab8-68015bac7551",
+  "timestamp": "2025-08-05T17:22:14.933439Z",
+  "location": {
+    "latitude": 37.483009,
+    "longitude": -122.175522
+  },
+  "speed_kmh": 16.4,
+  "battery_level_pct": 65.9,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:39.640250",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:39.653806",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efdb"
+  },
+  "vehicle_id": "a913b3e0-7464-4c28-8966-e152bf364d6d",
+  "timestamp": "2025-08-05T17:22:15.933439Z",
+  "location": {
+    "latitude": 37.339376,
+    "longitude": -122.132731
+  },
+  "speed_kmh": 73.2,
+  "battery_level_pct": 22.6,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:39.743626",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:39.755913",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efdc"
+  },
+  "vehicle_id": "050b2920-9361-4aef-9696-ddd967c8decf",
+  "timestamp": "2025-08-05T17:22:16.933439Z",
+  "location": {
+    "latitude": 37.457784,
+    "longitude": -122.182073
+  },
+  "speed_kmh": 80.2,
+  "battery_level_pct": 40,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:39.847362",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:39.859045",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664b09a709465f98efdd"
+  },
+  "vehicle_id": "4cd34b0d-46f1-4f64-a5ed-d05ba55035d6",
+  "timestamp": "2025-08-05T17:22:17.933439Z",
+  "location": {
+    "latitude": 37.470648,
+    "longitude": -122.114844
+  },
+  "speed_kmh": 60.4,
+  "battery_level_pct": 38.4,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:39.951599",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:39.963825",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efde"
+  },
+  "vehicle_id": "b915e402-4b42-423a-8fd9-2d5569bbd00f",
+  "timestamp": "2025-08-05T17:22:18.933439Z",
+  "location": {
+    "latitude": 37.320533,
+    "longitude": -122.107168
+  },
+  "speed_kmh": 100.8,
+  "battery_level_pct": 43.4,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:40.054927",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:40.066552",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efdf"
+  },
+  "vehicle_id": "e2d6a659-245b-4b2a-8cc9-9665130ec12e",
+  "timestamp": "2025-08-05T17:22:19.933439Z",
+  "location": {
+    "latitude": 37.349201,
+    "longitude": -122.134542
+  },
+  "speed_kmh": 107.4,
+  "battery_level_pct": 67.7,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:40.158222",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:40.166328",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe0"
+  },
+  "vehicle_id": "990e1572-1bf7-4538-9876-efb0f5e0a072",
+  "timestamp": "2025-08-05T17:22:20.933439Z",
+  "location": {
+    "latitude": 37.476371,
+    "longitude": -122.155287
+  },
+  "speed_kmh": 60.3,
+  "battery_level_pct": 24.6,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:40.260247",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:40.269145",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe1"
+  },
+  "vehicle_id": "6d9097a3-bf42-4ad0-8777-43ee3242281f",
+  "timestamp": "2025-08-05T17:22:21.933439Z",
+  "location": {
+    "latitude": 37.356193,
+    "longitude": -122.124151
+  },
+  "speed_kmh": 58.9,
+  "battery_level_pct": 21.8,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:40.362649",
+  "battery_status": "LOW",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:40.376424",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe2"
+  },
+  "vehicle_id": "47357c86-41f2-472f-ad12-b61aef84fc21",
+  "timestamp": "2025-08-05T17:22:22.933439Z",
+  "location": {
+    "latitude": 37.306223,
+    "longitude": -122.112062
+  },
+  "speed_kmh": 73.8,
+  "battery_level_pct": 56.7,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:40.467403",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:40.481263",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe3"
+  },
+  "vehicle_id": "5206969f-66b6-441c-b907-f9dc60edcd18",
+  "timestamp": "2025-08-05T17:22:23.933439Z",
+  "location": {
+    "latitude": 37.307031,
+    "longitude": -122.166461
+  },
+  "speed_kmh": 16.4,
+  "battery_level_pct": 94.2,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:40.571520",
+  "battery_status": "HIGH",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:40.587692",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe4"
+  },
+  "vehicle_id": "6aefe9fb-dfaa-483f-880d-0313e7bec3b8",
+  "timestamp": "2025-08-05T17:22:24.933439Z",
+  "location": {
+    "latitude": 37.356241,
+    "longitude": -122.162206
+  },
+  "speed_kmh": 24.4,
+  "battery_level_pct": 24.8,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:40.677030",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:40.692434",
+  "risk_score": 1
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe5"
+  },
+  "vehicle_id": "3611dee0-4eee-4058-a3a6-14145203b918",
+  "timestamp": "2025-08-05T17:22:25.933439Z",
+  "location": {
+    "latitude": 37.426879,
+    "longitude": -122.164841
+  },
+  "speed_kmh": 69.6,
+  "battery_level_pct": 45.9,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:40.781489",
+  "battery_status": "MEDIUM",
+  "speed_category": "SUBURBAN",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:40.795750",
+  "risk_score": 4
+},
+{
+  "_id": {
+    "$oid": "6894664c09a709465f98efe6"
+  },
+  "vehicle_id": "f812a4b7-8da8-4409-9ced-d0bacb31448a",
+  "timestamp": "2025-08-05T17:22:26.933439Z",
+  "location": {
+    "latitude": 37.360792,
+    "longitude": -122.189073
+  },
+  "speed_kmh": 92.7,
+  "battery_level_pct": 44.5,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:40.885328",
+  "battery_status": "MEDIUM",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:40.896015",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efe7"
+  },
+  "vehicle_id": "72b86bb5-a3bf-4edf-9537-fb1d52878321",
+  "timestamp": "2025-08-05T17:22:27.933439Z",
+  "location": {
+    "latitude": 37.392184,
+    "longitude": -122.151615
+  },
+  "speed_kmh": 95.9,
+  "battery_level_pct": 27.4,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:40.989054",
+  "battery_status": "LOW",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:41.003576",
+  "risk_score": 5
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efe8"
+  },
+  "vehicle_id": "29ad58d6-b3af-46df-812f-b364a9c6d222",
+  "timestamp": "2025-08-05T17:22:28.933439Z",
+  "location": {
+    "latitude": 37.33171,
+    "longitude": -122.108291
+  },
+  "speed_kmh": 98.8,
+  "battery_level_pct": 94.3,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:41.094113",
+  "battery_status": "HIGH",
+  "speed_category": "HIGHWAY",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:41.106515",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efe9"
+  },
+  "vehicle_id": "dc1567e7-58cd-40fb-802f-ea40f192aab1",
+  "timestamp": "2025-08-05T17:22:29.933439Z",
+  "location": {
+    "latitude": 37.462043,
+    "longitude": -122.166217
+  },
+  "speed_kmh": 75.5,
+  "battery_level_pct": 78.3,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:41.198547",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:41.204564",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efea"
+  },
+  "vehicle_id": "19b516cd-5e5f-49dd-ad7c-fe8fd2a0b5d8",
+  "timestamp": "2025-08-05T17:22:30.933439Z",
+  "location": {
+    "latitude": 37.300651,
+    "longitude": -122.187717
+  },
+  "speed_kmh": 6.7,
+  "battery_level_pct": 26.3,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:41.300869",
+  "battery_status": "LOW",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:41.307196",
+  "risk_score": 3
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efeb"
+  },
+  "vehicle_id": "83d473da-8796-48b1-ab00-dc931b1bc7f7",
+  "timestamp": "2025-08-05T17:22:31.933439Z",
+  "location": {
+    "latitude": 37.417679,
+    "longitude": -122.197029
+  },
+  "speed_kmh": 19.6,
+  "battery_level_pct": 56.6,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:41.403296",
+  "battery_status": "MEDIUM",
+  "speed_category": "CITY_DRIVING",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:41.417935",
+  "risk_score": 2
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efec"
+  },
+  "vehicle_id": "f4c166af-0519-4a58-9d94-fc164058c589",
+  "timestamp": "2025-08-05T17:22:32.933439Z",
+  "location": {
+    "latitude": 37.44663,
+    "longitude": -122.110451
+  },
+  "speed_kmh": 39.3,
+  "battery_level_pct": 91.1,
+  "error_codes": [],
+  "processed_at": "2025-08-07T14:09:41.507836",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "NONE",
+  "risk_level": "LOW",
+  "consumed_at": "2025-08-07T14:09:41.521900",
+  "risk_score": 0
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efed"
+  },
+  "vehicle_id": "bde8d5ca-a73f-4fa8-835e-73dced60540e",
+  "timestamp": "2025-08-05T17:22:33.933439Z",
+  "location": {
+    "latitude": 37.380679,
+    "longitude": -122.193362
+  },
+  "speed_kmh": 103.8,
+  "battery_level_pct": 25.2,
+  "error_codes": [
+    "U0100",
+    "BMS01"
+  ],
+  "processed_at": "2025-08-07T14:09:41.611797",
+  "battery_status": "LOW",
+  "speed_category": "HIGHWAY",
+  "error_severity": "HIGH",
+  "risk_level": "HIGH",
+  "consumed_at": "2025-08-07T14:09:41.624448",
+  "risk_score": 6
+},
+{
+  "_id": {
+    "$oid": "6894664d09a709465f98efee"
+  },
+  "vehicle_id": "fe1c5b59-f745-4c7f-bd62-40263e6cea89",
+  "timestamp": "2025-08-05T17:22:34.933439Z",
+  "location": {
+    "latitude": 37.365935,
+    "longitude": -122.122032
+  },
+  "speed_kmh": 34,
+  "battery_level_pct": 95.8,
+  "error_codes": [
+    "P0456"
+  ],
+  "processed_at": "2025-08-07T14:09:41.716719",
+  "battery_status": "HIGH",
+  "speed_category": "SUBURBAN",
+  "error_severity": "MEDIUM",
+  "risk_level": "MEDIUM",
+  "consumed_at": "2025-08-07T14:09:41.730293",
+  "risk_score": 2
+}]

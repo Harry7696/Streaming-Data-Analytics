@@ -1,0 +1,49 @@
+@echo off
+echo ====================================
+echo Tesla Kafka Pipeline Setup Script
+echo ====================================
+echo.
+
+echo Step 1: Installing Python Dependencies...
+echo ----------------------------------------
+pip install kafka-python pymongo requests pandas
+echo.
+
+echo Step 2: Starting Docker Services...
+echo -----------------------------------
+docker-compose up -d
+echo.
+
+echo Waiting for services to start up...
+timeout /t 30 /nobreak > nul
+echo.
+
+echo Step 3: Creating Kafka Topic...
+echo --------------------------------
+docker exec kafka kafka-topics --create --topic tesla-telemetry --bootstrap-server localhost:9092 --partitions 3 --replication-factor 1
+echo.
+
+echo Step 4: Verifying Kafka Topic...
+echo ---------------------------------
+docker exec kafka kafka-topics --list --bootstrap-server localhost:9092
+echo.
+
+echo Step 5: Checking Docker Services...
+echo -----------------------------------
+docker ps
+echo.
+
+echo ====================================
+echo Setup Complete! 
+echo ====================================
+echo.
+echo Next steps:
+echo 1. Open a new terminal and run: python tesla_consumer.py
+echo 2. Open another terminal and run: python tesla_producer.py
+echo 3. Open a third terminal and run: python analytics_queries.py
+echo.
+echo MongoDB Web Interface: http://localhost:8081
+echo Username: admin
+echo Password: password
+echo.
+pause
